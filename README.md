@@ -65,6 +65,8 @@ Change detection data set with pixel-level binary labels；
 
 `list`: contains `train.txt, val.txt and test.txt`, each file records the image names (XXX.png) in the change detection dataset.
 
+## License
+This project is licensed under the Apache License 2.0 – see the [LICENSE](LICENSE) file for details.
 
 ## Citation
 
